@@ -13,4 +13,4 @@ Diagrama de conexion del display al esp32 (NO I2C).
 
 
 ![](https://github.com/crivellito/esp32-FDS/blob/main/images/conSensorTemp.jpeg)
-)
+![](https://github.com/crivellito/esp32-FDS/blob/main/images/sensorTemp.jpeg)
