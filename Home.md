@@ -10,3 +10,6 @@ Ultimo avance en conexiones:
 Diagrama de conexion del display al esp32 (NO I2C).
 
 ![Schematic Display 16x2 - esp32](https://github.com/crivellito/esp32-FDS/blob/main/images/73951daa-d3b4-4893-ae45-0869e968c56f.jpeg)
+
+
+![]()
